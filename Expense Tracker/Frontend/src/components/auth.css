@@ -1,0 +1,83 @@
+/* Full dark background */
+.auth-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top left, #1f2937, #0f172a);
+}
+
+/* Glass card */
+.auth-box {
+  background: rgba(17, 24, 39, 0.8);
+  backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 16px;
+  width: 380px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  color: white;
+}
+
+/* Title */
+.auth-box h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Inputs */
+.auth-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.auth-box input:focus {
+  outline: none;
+  border: 1px solid #6366f1;
+  box-shadow: 0 0 10px #6366f1;
+}
+
+/* Button */
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* Error */
+.error {
+  color: #f87171;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Register link */
+.auth-box a {
+  color: #818cf8;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.auth-box a:hover {
+  text-decoration: underline;
+}
